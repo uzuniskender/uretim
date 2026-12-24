@@ -1,0 +1,1 @@
+import{f4 as r}from"./index-CC1gr-79.js";const s=r("sureFark.sureFarklari","okuma"),e=r("sureFark.sureUyarilari","okuma"),u=r("sureFark.sureNedeni","okuma"),i=r("sureFark.sureAyari","okuma"),o=r("sureFark.sureAyariKaydet","yonetim"),k=r("sureFark.istasyonHizlari","okuma"),t=r("sureFark.sureOperatorFarki","okuma");export{o as a,s as b,u as c,t as d,e,k as i,i as s};

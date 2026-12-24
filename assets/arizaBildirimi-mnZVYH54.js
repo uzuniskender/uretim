@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const r=a("bakim.arizaPano","okuma"),s=a("operasyon.arizaBildir","yazma"),z=a("bakim.arizaUstlen","yazma"),o=a("bakim.arizaKapat","yazma"),m=a("bakim.arizaDurusBagla","yazma");export{s as a,m as b,o as c,r as d,z as e};

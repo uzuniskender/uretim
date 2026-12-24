@@ -1,0 +1,1 @@
+import{f4 as s}from"./index-CC1gr-79.js";const o=s("simulasyon.ilerleme","okuma"),i=s("simulasyon.hazirla","yonetim"),l=s("simulasyon.parcaKos","yonetim"),m=s("simulasyon.birlestir","yonetim"),n=s("simulasyon.raporlar","okuma"),r=s("simulasyon.rapor","okuma"),u=s("simulasyon.talepAc","yazma");export{i as a,o as b,l as c,n as d,r as e,u as f,m as s};

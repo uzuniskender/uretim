@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const m=a("operasyon.talimatDurumu","okuma"),r=a("operasyon.talimatOkudum","yazma"),o=a("talimat.rotaOperasyonlari","okuma"),i=a("talimat.okumayanOperatorler","okuma"),s=a("firmaAyari.talimatAyari","okuma"),u=a("firmaAyari.talimatAyariKaydet","yonetim");export{u as a,m as b,r as c,i as o,o as r,s as t};

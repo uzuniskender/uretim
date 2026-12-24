@@ -1,0 +1,1 @@
+import{f4 as s}from"./index-CC1gr-79.js";const a=s("belge.isEmri","okuma"),e=s("belge.isEmriPaketi","okuma"),t=s("belge.sevk","okuma"),o=s("belge.toplamaListesi","okuma"),m=s("belge.siparisOnayPaketi","okuma"),k=s("belge.siparisOnayListesi","okuma");export{e as a,k as b,m as c,a as i,t as s,o as t};

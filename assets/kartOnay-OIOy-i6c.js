@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const y=a("firmaAyari.kartOnayOku","okuma"),t=a("firmaAyari.kartOnayKaydet","yonetim"),k=a("kartOnay.bekleyenler","okuma"),n=a("kartOnay.karar","yazma");export{t as a,k as b,n as c,y as k};

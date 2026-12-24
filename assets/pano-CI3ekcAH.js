@@ -1,0 +1,1 @@
+function t(i,u,l,n,r){const a=n!==null&&n>0&&l!==null?l/n*100:null;return{durgun:i>r.acikDk&&u>=r.girisYokDk,ilerleme:a,tamamlaniyor:a!==null&&a>=r.tamamlanmaYuzde&&a<100}}function k(i,u,l){const n=u===null?null:Math.max(0,Math.round((Date.parse(i)-Date.parse(u))/864e5));return{gun:n,renk:n===null?null:n>=l.kirmiziGun?"kritik":n>=l.sariGun?"uyari":null}}export{k as a,t as p};

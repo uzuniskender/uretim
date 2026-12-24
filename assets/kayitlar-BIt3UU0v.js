@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const s=a("kayitlar.islemDokumu","okuma"),r=a("kayitlar.islemAyrintisi","okuma"),e=a("kayitlar.alanGeriAl","yazma"),l=a("kayitlar.dokumSecenekleri","okuma"),o=a("kayitlar.baskasiDegistirdi","okuma"),t=a("kayitlar.topluGeriAl","yazma"),k=a("kayitlar.sonVeriGirisleri","okuma");export{e as a,o as b,s as c,l as d,r as i,k as s,t};

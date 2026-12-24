@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const o=a("rapor.kaynaklar","okuma"),s=a("rapor.liste","okuma"),p=a("rapor.calistir","okuma"),t=a("rapor.seri","okuma"),i=a("rapor.kaydet","yazma"),n=a("rapor.sil","yazma"),k=a("rapor.pano","okuma");export{i as a,o as b,t as c,n as d,s as e,k as p,p as r};

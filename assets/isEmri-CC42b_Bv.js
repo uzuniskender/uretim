@@ -1,0 +1,1 @@
+import{f4 as i}from"./index-CC1gr-79.js";const m=i("isEmri.merkez","okuma"),r=i("isEmri.wipEsigiKaydet","yazma"),s=i("isEmri.merkezHam","okuma"),a=i("isEmri.merkezOzet","okuma"),k=i("isEmri.merkezMalzeme","okuma"),z=i("isEmri.merkezGunleri","okuma"),o=i("isEmri.merkezFarki","okuma");export{z as a,s as b,k as c,a as d,m as e,o as i,r as w};

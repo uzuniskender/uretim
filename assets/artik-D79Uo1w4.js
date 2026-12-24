@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";a("artik.artiklar","okuma");const i=a("artik.artikEkle","yazma");a("artik.kesimArtiklariniYaz","yazma");const k=a("artik.artikFireyeAyir","yazma"),t=a("depo.acikBarHavuzu","okuma"),e=a("depo.artikHurdadanGeriAl","yazma");export{t as a,i as b,k as c,e as d};

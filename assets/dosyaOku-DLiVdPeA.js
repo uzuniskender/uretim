@@ -1,0 +1,1 @@
+import{s as e}from"./index-CC1gr-79.js";async function n(a){if(!a.adres)return Uint8Array.from(atob(a.veri),i=>i.charCodeAt(0));const r=await fetch(a.adres,{signal:AbortSignal.timeout(3e4),credentials:"omit"});if(!r.ok)throw new e("Dosya indirilemedi; yeniden açmayı deneyin.");return new Uint8Array(await r.arrayBuffer())}export{n as d};

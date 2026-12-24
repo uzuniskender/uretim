@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const o=a("operasyon.sahaPinDurumu","okuma"),r=a("operasyon.sahaOturumlari","okuma"),n=a("operasyon.sahaPinDogrula","yazma"),i=a("operasyon.sahaPinBelirle","yazma"),u=a("operasyon.sahaOturumKapat","yazma"),m=a("kullanici.sahaPinSifirla","yonetim");export{r as a,i as b,n as c,o as d,m as e,u as s};

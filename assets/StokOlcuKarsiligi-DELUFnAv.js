@@ -1,0 +1,1 @@
+import{eS as m,cg as u}from"./index-CC1gr-79.js";function t({deger:i}){const{t:s,sayi:l}=m();return i?u.jsxs("span",{className:"soluk kucuk",children:[" = ",l(i.miktar)," ",s(i.birim==="m"?"dilim14.olcu_m":"dilim14.olcu_m2")]}):null}export{t as S};

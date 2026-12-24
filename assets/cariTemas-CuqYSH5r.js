@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const m=a("cariTemas.liste","okuma"),i=a("cariTemas.kaydet","yazma"),e=a("cariTemas.takip","yazma"),c=a("cariTemas.sil","yazma"),t=a("cariTemas.memnuniyet","okuma");export{m as a,c as b,i as c,e as d,t as m};

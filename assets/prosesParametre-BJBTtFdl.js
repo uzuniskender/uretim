@@ -1,0 +1,1 @@
+import{f4 as s}from"./index-CC1gr-79.js";const a=s("proses.liste","okuma"),o=s("proses.tanimKaydet","yazma"),r=s("proses.pencereKaydet","yazma"),t=s("proses.durdurmaKaydet","yonetim"),p=s("proses.saha","okuma"),d=s("proses.degerKaydet","yazma");export{t as a,a as b,r as c,p as d,o as e,d as p};

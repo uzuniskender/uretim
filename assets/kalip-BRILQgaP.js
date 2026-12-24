@@ -1,0 +1,1 @@
+import{f4 as a}from"./index-CC1gr-79.js";const i=a("kalip.kalipKartlari","okuma"),k=a("kalip.kalipSecenekleri","okuma"),e=a("kalip.kalipKartiKaydet","yazma"),p=a("kalip.kalipPresleri","okuma"),s=a("kalip.kalipPresBagla","yazma"),r=a("kalip.gozYukle","yazma");export{e as a,i as b,s as c,p as d,k as e,r as k};

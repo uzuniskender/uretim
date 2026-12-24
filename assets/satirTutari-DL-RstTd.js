@@ -1,0 +1,1 @@
+function t(i){const r=i.iskontoOrani??0;if(!Number.isFinite(r)||r<0||r>100)throw new RangeError("İskonto 0–100 arasında olmalı.");if(!Number.isFinite(i.miktar)||i.birimFiyat!==null&&!Number.isFinite(i.birimFiyat))throw new RangeError("Geçersiz satır tutarı girdisi.");return i.birimFiyat===null?null:i.miktar*i.birimFiyat*(1-r/100)}export{t as s};

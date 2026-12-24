@@ -1,0 +1,1 @@
+const a="uretim.siparisIzleme.bicim",c=()=>{try{const t=localStorage.getItem(a);return t==="satir"||t==="hafta"?t:"siparis"}catch{return"siparis"}},i=t=>{try{localStorage.setItem(a,t)}catch{}},s=()=>i("hafta");export{i as a,c as b,s as h};
