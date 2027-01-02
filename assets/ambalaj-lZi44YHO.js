@@ -1,0 +1,1 @@
+import{f5 as a}from"./index-Db-CB2Kn.js";const m=a("ambalaj.kurallar","okuma"),r=a("ambalaj.ihtiyaclar","okuma"),e=a("ambalaj.kaydet","yazma"),s=a("ambalaj.secenekler","okuma");export{r as a,m as b,e as c,s as d};

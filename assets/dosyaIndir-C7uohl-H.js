@@ -1,0 +1,1 @@
+function r(e,t,o){const c=URL.createObjectURL(new Blob([e],{type:o}));try{const n=document.createElement("a");n.href=c,n.download=t,n.click()}finally{URL.revokeObjectURL(c)}}function a(e,t){return URL.createObjectURL(new Blob([e],{type:t}))}export{r as d,a as e};

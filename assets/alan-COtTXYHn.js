@@ -1,0 +1,1 @@
+import{f5 as a}from"./index-Db-CB2Kn.js";const n=a("alan.varliklar","okuma"),e=a("alan.liste","okuma"),s=a("alan.ekle","yonetim"),o=a("alan.duzenle","yonetim"),i=a("alan.sil","yonetim");a("alan.sirala","yonetim");export{o as a,s as b,i as c,n as d,e};

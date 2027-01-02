@@ -1,0 +1,1 @@
+import{dR as t,ah as i}from"./index-Db-CB2Kn.js";function m(l,s){const u=t.useContext(i),e=t.useMemo(()=>({nesil:0}),[u,s]);t.useLayoutEffect(()=>{u?.duzenleme.duzenle(e,s,l)},[u,l,s,e]),t.useLayoutEffect(()=>{const o=++e.nesil;return()=>{queueMicrotask(()=>{e.nesil===o&&u?.duzenleme.duzenle(e,s,!1)})}},[u,s,e])}export{m as u};

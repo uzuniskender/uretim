@@ -1,0 +1,1 @@
+import{f5 as a}from"./index-Db-CB2Kn.js";const y=a("firmaAyari.kartOnayOku","okuma"),t=a("firmaAyari.kartOnayKaydet","yonetim"),k=a("kartOnay.bekleyenler","okuma"),n=a("kartOnay.karar","yazma");export{t as a,k as b,n as c,y as k};

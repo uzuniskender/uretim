@@ -1,0 +1,1 @@
+import{f5 as i}from"./index-Db-CB2Kn.js";const a=i("dosyaEki.liste","okuma"),e=i("dosyaEki.emirSurumu","okuma"),o=i("dosyaEki.icerik","okuma"),k=i("dosyaEki.sinir","okuma"),m=i("dosyaEki.ekle","yazma"),r=i("dosyaEki.sil","yazma"),y=i("dosyaEki.yetimTemizle","yonetim");export{r as a,m as b,a as c,k as d,o as e,e as f,y};
